@@ -75,7 +75,7 @@ code fence without language {MD040:73} {MD046:73}
 ```
 
 ~~~js
-code fence with different style {MD048:77} {MD046:77}
+code fence with different style {MD048:77} {MD046:77} {MD048:79}
 ~~~
 
 [empty link]() {MD042}

@@ -26,4 +26,4 @@ None of the above should trigger any heading related rules.
 Code block without a language specifier
 ```
 
-{MD040:25} {MD048:15}
+{MD040:25} {MD048:15} {MD048:21}

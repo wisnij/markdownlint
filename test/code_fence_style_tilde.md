@@ -1,7 +1,7 @@
 # code_fence_style_tilde
 
 ```text
-This is {MD048:3} a code block
+This is {MD048:3} a code block {MD048:5}
 ```
 
 ~~~text
@@ -10,7 +10,7 @@ This is a code block
 
 ```text
 ~~~
-This is not fine {MD048:11}
+This is not fine {MD048:11} {MD048:15}
 ~~~
 ```
 
